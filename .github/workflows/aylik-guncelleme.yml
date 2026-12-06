@@ -12,6 +12,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     steps:
       - name: Depoyu al
         uses: actions/checkout@v4
@@ -98,7 +99,7 @@ jobs:
         uses: peter-evans/create-pull-request@v7
         with:
           token: ${{ github.token }}
-          branch: ci/aylik-guncelleme
+          branch: otomatik/aylik-veri
           delete-branch: false
           commit-message: "Veri: MEB okul listesini güncelle"
           title: "Veri: MEB okul listesini güncelle"

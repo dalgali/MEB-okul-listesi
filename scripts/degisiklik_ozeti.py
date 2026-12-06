@@ -64,10 +64,7 @@ def main() -> int:
              "Kurum bilgileri karşılaştırıldı; `cekim_tarihi` değişikliği sayılmadı.", "",
              *section("Eklenen kurum", added_codes, new), "",
              *section("Kaldırılan kurum", removed_codes, old), "",
-             *section("Bilgisi değişen kurum", changed_codes, new), "",
-             "---", "",
-             "Workflow'un PR açabilmesi için **Settings > Actions > General** altında "
-             "**Allow GitHub Actions to create and approve pull requests** seçeneği açık olmalıdır.", ""]
+             *section("Bilgisi değişen kurum", changed_codes, new), ""]
     result = "\n".join(lines)
     if args.output:
         args.output.write_text(result, encoding="utf-8")
