@@ -157,6 +157,14 @@ Tamamlandı.
 
 ---
 
+## Otomatik güncelleme
+
+GitHub Actions her ayın 1'inde 03:00 UTC'de listeyi yeniler. Yeni veri varsa
+CSV, JSON, XLSX ve SQLite dosyalarını içeren bir PR açılır; değişiklik yoksa PR açılmaz.
+İş akışı Actions sekmesinden elle de çalıştırılabilir.
+
+---
+
 ## Sık sorulanlar
 
 **Bu yasal mı?** Veri MEB'in herkese açık sayfasından geliyor, giriş/şifre
